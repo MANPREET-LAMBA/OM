@@ -1,0 +1,33 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Condiment&family=Kalnia:wght@100..700&family=Mogra&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap');
+.bgx {
+  background-image: url('./components//image/wave.jpeg'); /* relative path from CSS file */
+  background-size: cover;
+  background-position: center;
+}
+.bgx2 {
+  background-image: url('./components//image/bg.jpeg'); /* relative path from CSS file */
+  background-size: cover;
+  background-position: center;
+}
+.glow-border {
+     /* optional */
+  box-shadow: 
+    0 0 5px gold,
+    0 0 10px gold,
+    0 0 20px gold,
+    0 0 40px rgba(255, 215, 0, 0.7); /* soft golden glow */
+  transition: box-shadow 0.3s ease;
+}
+
+.glow-border:hover {
+  box-shadow: 
+    0 0 10px gold,
+    0 0 20px gold,
+    0 0 30px gold,
+    0 0 60px rgba(255, 215, 0, 0.9);
+}

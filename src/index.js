@@ -1,13 +1,24 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
+import './main.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import Load from './components/Load';
+
+import  { Suspense } from "react";
+
+// Lazy import the component
+const Appx = React.lazy(() => import("./App"));
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    {/* <App /> */}
+   
+    <Suspense fallback={ <Load/>}>
+        <Appx />
+      </Suspense>
   </React.StrictMode>
 );
 
@@ -15,3 +26,4 @@ root.render(
 // to log results (for example: reportWebVitals(console.log))
 // or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
 reportWebVitals();
+ 
